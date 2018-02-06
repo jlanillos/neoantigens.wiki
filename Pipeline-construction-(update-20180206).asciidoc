@@ -1,0 +1,26 @@
+DATA PREPROCESSING (DNAseq)
+
+Input: indexed genome reference, fastq input files (paired-end)
+Output: recalibrated BAM files and metrics report 
+Tools: TrimGalore and CutAdapt (Trimming), FastQC+MultiQC (Data QC), BWAmem (alignment), Picard Tools(MarkDuplicates, Sort), GATK Indel Realignment and Base Recalibration, Picard Tools and Sambamba (metrics calculation: alignment, coverage)
+
+DATA PREPROCESSING (RNAseq)
+
+VARIANT CALLING AND ANNOTATION
+
+Input: recalibrated BAM files
+Tools: VarDict, Mutect2, freebayes, HaplotypeCaller (GATK) (variant calling), VariantAnottator and Oncotator (Variant Annotation)
+Output: VCF files with the annotated variants
+
+NEOANTIGEN PREDICTION
+
+1) Accurate genome-level predictor of neoantigens: Neopepsee
+
+Input: RNAseq data (fastq), 
+
+2) Neoantigen fitness model
+
+
+PRIORITIZATION
+
+VISUALIZATION
