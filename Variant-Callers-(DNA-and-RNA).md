@@ -1,8 +1,7 @@
 During this project, the idea is to use several variant callers and merge/find a consensus for the somatic non-synonymous mutations found that will be annotated. Below, a brief description of the variant callers planned to be implemented:
 
-**MUTECT2**
+**MUTECT2**[software info](https://software.broadinstitute.org/gatk/documentation/tooldocs/3.8-0/org_broadinstitute_gatk_tools_walkers_cancer_m2_MuTect2.php)
 
-`https://software.broadinstitute.org/gatk/documentation/tooldocs/3.8-0/org_broadinstitute_gatk_tools_walkers_cancer_m2_MuTect2.php `
 
 Somatic SNP and indel caller that combines the DREAM challenge-winning somatic genotyping engine of the original MuTect (Cibulskis et al., 2013) with the assembly-based machinery of HaplotypeCaller.
 
