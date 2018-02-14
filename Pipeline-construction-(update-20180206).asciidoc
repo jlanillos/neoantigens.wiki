@@ -29,6 +29,10 @@ https://github.com/griffithlab/pVAC-Seq[https://github.com/griffithlab/pVAC-Seq]
 Install pvactools:
 
 http://pvactools.readthedocs.io/en/latest/install.html[http://pvactools.readthedocs.io/en/latest/install.html]
+
+Install IEDB:
+
+http://www.iedb.org/[http://www.iedb.org/]
 3) Neoantigen fitness model
 
 
