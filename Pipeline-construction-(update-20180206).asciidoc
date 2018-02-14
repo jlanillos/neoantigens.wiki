@@ -18,7 +18,12 @@ NEOANTIGEN PREDICTION
 
 Input: RNAseq data (fastq), 
 
-2) Neoantigen fitness model
+https://sourceforge.net/p/neopepsee/wiki/Home/[https://sourceforge.net/p/neopepsee/wiki/Home/]
+
+2) pVAC-Seq
+https://github.com/griffithlab/pVAC-Seq[https://github.com/griffithlab/pVAC-Seq]
+
+3) Neoantigen fitness model
 
 
 PRIORITIZATION
