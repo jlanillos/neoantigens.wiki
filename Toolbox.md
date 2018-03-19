@@ -28,6 +28,9 @@ _Activate the environment every time you install a new tool and run analysis_
 
 **samtools**
 
+**RSeQC*
+[http://rseqc.sourceforge.net/](http://rseqc.sourceforge.net/)
+
 ### Alignment and RNAseq data handling
 
 **Hisat2**
