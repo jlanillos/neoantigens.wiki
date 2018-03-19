@@ -20,6 +20,8 @@ _Activate the environment every time you install a new tool and run analysis_
 
 ### Utilities
 
+_Note: add an explanation why each of these tools will be used. Add links to more info_
+
 **Snakemake**
 
 **seqtk**
