@@ -48,6 +48,8 @@ _Activate the environment every time you install a new tool and run analysis_
 
 ### Variant calling
 
+_During this project, the idea is to use several variant callers and merge/find a consensus for the somatic non-synonymous mutations found that will be annotated._
+
 **Strelka**
 
 **Vardict**
