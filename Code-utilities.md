@@ -7,3 +7,13 @@ Print the chr order:
 Sort by chr number:
 
 `cat in.vcf | awk '$1 ~ /^#/ {print $0;next} {print $0 | "LC_ALL=C sort -k1,1 -k2,2n"}' > out.sorted.vcf`
+
+** Managing BED files **
+
+Cut by first column, sort and show unique:
+
+`cut -f 1 Twist_Target_hg19.bed | sort | uniq -c`
+
+** Print jobs **
+
+`sacct -u <user_name> --format "JobID,JobName%50,State,Start" -S YYYY-MM-DD-HH:MM:SS`
