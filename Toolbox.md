@@ -61,11 +61,11 @@ _During this project, the idea is to use several variant callers and merge/find 
 
 ## MUTATIONAL SIGNATURES 
 
-** MutationalPatterns **
+**MutationalPatterns**
 
 [https://github.com/UMCUGenetics/MutationalPatterns](https://github.com/UMCUGenetics/MutationalPatterns)
 
-** SuperFreq **
+**SuperFreq**
 
 [https://github.com/ChristofferFlensburg/superFreq](https://github.com/ChristofferFlensburg/superFreq)
 
