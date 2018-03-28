@@ -58,3 +58,14 @@ _During this project, the idea is to use several variant callers and merge/find 
 
 **Mutect2** (it is part of GATK)
 
+
+## MUTATIONAL SIGNATURES 
+
+** MutationalPatterns **
+
+[https://github.com/UMCUGenetics/MutationalPatterns](https://github.com/UMCUGenetics/MutationalPatterns)
+
+** SuperFreq **
+
+[https://github.com/ChristofferFlensburg/superFreq](https://github.com/ChristofferFlensburg/superFreq)
+
