@@ -44,9 +44,10 @@ _Use the VCF file from the tumor/normal DNA variant calling analysis_
 
 1. Extract a list with positions from vcf (indels)**
 
-vcftools --vcf input.vcf --keep-only-indels --recode --recode-INFO-all --out indels_only.vcf
+`vcftools --vcf input.vcf --keep-only-indels --recode --recode-INFO-all --out indels_only.vcf`
 
-cat indels_only.vcf | vcf-annotate --fill-type | awk '{if($8 ~ /snp/)print $1"\t"$2"\t"$2; else if($8 ~ /del/)print $1"\t"$2"\t"$2; else if($8 ~ /ins/)print $1"\t"$2"\t"$2+(length($5))}' > indels_file_list.txt
+
+`cat indels_only.vcf | vcf-annotate --fill-type | awk '{if( ~ /snp/)print "\t""\t"; else if( ~ /del/)print "\t""\t"; else if( ~ /ins/)print "\t""\t"+(length())}' > indels_file_list.txt`
 
 
 _snvs_file_list.txt and indels_file_list.txt will be ready to be used as input lists for bam-readcount_
