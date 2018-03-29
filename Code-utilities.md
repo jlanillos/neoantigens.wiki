@@ -18,10 +18,10 @@ Cut by first column, sort and show unique:
 
 `sacct -u <user_name> --format "JobID,JobName%50,State,Start" -S YYYY-MM-DD-HH:MM:SS`
 
-#Prepare "file list" for bam_readcount
+# Prepare "file list" for bam_readcount
 _Use the VCF file from the tumor/normal DNA variant calling analysis_
 
-##snvs:
+## snvs:
 1. Extract substitutions only
 `vcftools --vcf input.vcf --remove-indels --recode --recode-INFO-all --out SNPs_only.vcf`
 
@@ -38,7 +38,7 @@ _Use the VCF file from the tumor/normal DNA variant calling analysis_
 
 `bcftools query -f '%CHROM\t%POS\t%POS\n' input.bcf > snvs_file_list.txt`
 
-##Indels
+## Indels
 
 1. Extract a list with positions from vcf (indels)**
 
