@@ -17,3 +17,7 @@ Cut by first column, sort and show unique:
 ** Print jobs **
 
 `sacct -u <user_name> --format "JobID,JobName%50,State,Start" -S YYYY-MM-DD-HH:MM:SS`
+
+** Extract a list with positions from vcf (indels) **
+
+cat indels.vcf | vcf-annotate --fill-type | awk '{if($8 ~ /snp/)print $1"\t"$2"\t"$2; else if($8 ~ /del/)print $1"\t"$2"\t"$2; else if($8 ~ /ins/)print $1"\t"$2"\t"$2+(length($5))}' > indels_list.txt
