@@ -8,6 +8,10 @@ Sort by chr number:
 
 `cat in.vcf | awk '$1 ~ /^#/ {print $0;next} {print $0 | "LC_ALL=C sort -k1,1 -k2,2n"}' > out.sorted.vcf`
 
+Remove samples from VCF:
+
+`vcftools --vcf input.vcf --remove list_to_remove.txt --recode --recode-INFO-all --out <output_name>`
+
 **Managing BED files**
 
 Cut by first column, sort and show unique:
