@@ -53,5 +53,5 @@ _Use the VCF file from the tumor/normal DNA variant calling analysis_
 _snvs_file_list.txt and indels_file_list.txt will be ready to be used as input lists for bam-readcount_
 
 
-`bam-readcount -f <ref.fa> -l <snvs/indels_file_list.txt> -i (only for indels) <input DNA or RNA.bam>`
+`bam-readcount -f <ref.fa> -l <snvs/indels_file_list.txt> -w 1 -i (only for indels) <input DNA or RNA.bam> > <bam-readcount.out.txt`
 
