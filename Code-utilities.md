@@ -1,5 +1,13 @@
 **VCF managing**
 
+Filtering PASS filters variants:
+
+`vcftools --vcf input.vcf --remove-filtered-all --recode --recode-INFO-all --out PASS_input.vcf`
+
+Filtering to get "Somatic Variants":
+
+`grep -E "(^#|\STATUS=StrongSomatic)" input.vcf > output.vcf`
+
 Print the chr order:
 
 `grep -v "#" in.vcf | cut -f 1 | uniq | tr "\n" " "`
