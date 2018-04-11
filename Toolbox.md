@@ -66,13 +66,13 @@ Sequence Ontology
 
 Main usage:
 
-VEP=/../tools/pvacseq/ensembl-vep/vep
-PLUGGING_DIR=/../tools/pvacseq/VEP_plugins/
-INPUT=input.vcf
-OUTPUT=vep_input.vcf
-REF=~/.vep/homo_sapiens/91_GRCh37/Homo_sapiens.GRCh37.75.dna.primary_assembly.fa.gz
+`VEP=/../tools/pvacseq/ensembl-vep/vep`
+`PLUGGING_DIR=/../tools/pvacseq/VEP_plugins/`
+`INPUT=input.vcf`
+`OUTPUT=vep_input.vcf`
+`REF=~/.vep/homo_sapiens/91_GRCh37/Homo_sapiens.GRCh37.75.dna.primary_assembly.fa.gz`
 
-perl $VEP --input_file $INPUT --format vcf --output_file $OUTPUT --vcf --symbol --terms SO --plugin **Downstream** --plugin **Wildtype** --dir_plugins $PLUGGING_DIR --offline --fork 4 --fasta $REF --grch37 --variant_class
+`perl $VEP --input_file $INPUT --format vcf --output_file $OUTPUT --vcf --symbol --terms SO --plugin **Downstream** --plugin **Wildtype** --dir_plugins $PLUGGING_DIR --offline --fork 4 --fasta $REF --grch37 --variant_class`
 
 ## MUTATIONAL SIGNATURES 
 
