@@ -59,3 +59,8 @@ _snvs_file_list.txt and indels_file_list.txt will be ready to be used as input l
 
 `bam-readcount -f <ref.fa> -l <snvs/indels_file_list.txt> -w 1 -i (only for indels) <input DNA or RNA.bam> > <bam-readcount.out.txt`
 
+** Rename files **
+
+If you get a file like "whatever.recode.vcf" and want to remove "remove.vcf", do:
+
+`for fname in *.recode.vcf ; do mv "$fname" "$(echo "$fname" | sed -r 's/.recode.vcf//')" ; done`
