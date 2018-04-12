@@ -1,40 +1,26 @@
 **VCF managing**
 
-* Filtering PASS filters variants:
-
-`vcftools --vcf input.vcf --remove-filtered-all --recode --recode-INFO-all --out PASS_input.vcf`
-
-* Filtering to get "Somatic Variants":
-
-`grep -E "(^#|\STATUS=StrongSomatic)" input.vcf > output.vcf`
-
-* Print the chr order:
+Print the chr order:
 
 `grep -v "#" in.vcf | cut -f 1 | uniq | tr "\n" " "`
 
-* Sort by chr number:
+Sort by chr number:
 
 `cat in.vcf | awk '$1 ~ /^#/ {print $0;next} {print $0 | "LC_ALL=C sort -k1,1 -k2,2n"}' > out.sorted.vcf`
 
-* Remove samples from VCF:
+Remove samples from VCF:
 
 `vcftools --vcf input.vcf --remove list_to_remove.txt --recode --recode-INFO-all --out <output_name>`
 
 **Managing BED files**
 
-* Cut by first column, sort and show unique:
+Cut by first column, sort and show unique:
 
 `cut -f 1 Twist_Target_hg19.bed | sort | uniq -c`
 
 **Print jobs**
 
 `sacct -u <user_name> --format "JobID,JobName%50,State,Start" -S YYYY-MM-DD-HH:MM:SS`
-
-**Rename files**
-
-If you get a file like "whatever.recode.vcf" and want to remove "remove.vcf", do:
-
-`for fname in *.recode.vcf ; do mv "$fname" "$(echo "$fname" | sed -r 's/.recode.vcf//')" ; done`
 
 # Prepare "file list" for bam_readcount
 
@@ -72,3 +58,6 @@ _snvs_file_list.txt and indels_file_list.txt will be ready to be used as input l
 
 
 `bam-readcount -f <ref.fa> -l <snvs/indels_file_list.txt> -w 1 -i (only for indels) <input DNA or RNA.bam> > <bam-readcount.out.txt`
+
+# Prepare VEP Annotated VCF file for pvacseq
+
