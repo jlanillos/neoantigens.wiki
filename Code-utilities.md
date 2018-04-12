@@ -22,6 +22,10 @@ Cut by first column, sort and show unique:
 
 `sacct -u <user_name> --format "JobID,JobName%50,State,Start" -S YYYY-MM-DD-HH:MM:SS`
 
+**Find StrongSomatic mutations**
+
+`grep -E "(^#|\STATUS=StrongSomatic)" $i > StrongSomatic_$i`
+
 # Prepare "file list" for bam_readcount
 
 _Use the VCF file from the tumor/normal DNA variant calling analysis_
