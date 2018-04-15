@@ -12,6 +12,10 @@ Remove samples from VCF:
 
 `vcftools --vcf input.vcf --remove list_to_remove.txt --recode --recode-INFO-all --out <output_name>`
 
+Concatenate VCF files:
+
+`java -cp /.../GenomeAnalysisTK.jar org.broadinstitute.gatk.tools.CatVariants -R /.../GRCh37_homo_sapiens_-d5-.fasta -V input_1.vcf -V input_2.vcf -out out.vcf -assumeSorted`
+
 **Managing BED files**
 
 Cut by first column, sort and show unique:
