@@ -46,7 +46,7 @@ _Use the VCF file from the tumor/normal DNA variant calling analysis_
 
 3. Convert vcf into bcf using bcftools
 
-`bcftools view -O u -o SNPs_only.vcf.recode.bcf SNPs_only.vcf.recode.vcf.gz`
+`bcftools view -SDu SNPs_only.vcf.recode.vcf.gz > SNPs_only.vcf.recode.bcf`
 
 4. Extract the list of SNPs
 
