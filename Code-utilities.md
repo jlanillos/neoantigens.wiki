@@ -69,3 +69,8 @@ _snvs_file_list.txt and indels_file_list.txt will be ready to be used as input l
 
 # Prepare VEP Annotated VCF file for pvacseq
 
+# Handle docs
+
+**Add header**
+
+`echo -e 'CHR\tCOORD\tREF\tALT\tMAF' | cat - EEW50_mutect.txt > temp && mv temp var_list_with_header/EEW50_mutect.txt`
