@@ -1,3 +1,7 @@
+**Samtools**
+
+`samtools view tumor.merged.bam 4:88535832-88535833 | grep ATAGCAGTGACAGCAGCAG --color=always | wc -l`
+
 **VCF managing**
 
 Print the chr order:
@@ -74,3 +78,5 @@ _snvs_file_list.txt and indels_file_list.txt will be ready to be used as input l
 **Add header**
 
 `echo -e 'CHR\tCOORD\tREF\tALT\tMAF' | cat - EEW50_mutect.txt > temp && mv temp var_list_with_header/EEW50_mutect.txt`
+
+
